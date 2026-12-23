@@ -32,7 +32,7 @@ PLANTILLAS = {
         {"Producto": "Papa Barcel 45g", "Fabricante": "BARCEL", "Ocasión": "INDIVIDUAL", "Precio ($)": 18.0, "Gramaje (g)": 45, "SOM (%)": 0.0},
         {"Producto": "Papatinas 31g", "Fabricante": "BARCEL", "Ocasión": "INDIVIDUAL", "Precio ($)": 18.0, "Gramaje (g)": 31, "SOM (%)": 0.0},
         {"Producto": "Receta Crujiente 57g", "Fabricante": "SABRITAS", "Ocasión": "INDIVIDUAL", "Precio ($)": 22.0, "Gramaje (g)": 57, "SOM (%)": 5.6},
-        {"Producto": "Chips 52g", "Fabricante": "BARCEL", "Ocasión": "INDIVIDUAL", "Precio ($)": 20.0, "Gramaje (g)": 52, "SOM (%)": 14.8},
+        {"Producto": "Chips 52g", "Fabricante": "BARCEL", "Ocasión": "INDIVIDUAL", "Precio ($)": 22.0, "Gramaje (g)": 52, "SOM (%)": 14.8},
         {"Producto": "Ruffles 48g", "Fabricante": "SABRITAS", "Ocasión": "INDIVIDUAL", "Precio ($)": 22.0, "Gramaje (g)": 48, "SOM (%)": 17.7},
         {"Producto": "Sabritas 45g", "Fabricante": "SABRITAS", "Ocasión": "INDIVIDUAL", "Precio ($)": 22.0, "Gramaje (g)": 45, "SOM (%)": 19.3},
         {"Producto": "Ruffles Mega Crunch 42g", "Fabricante": "SABRITAS", "Ocasión": "INDIVIDUAL", "Precio ($)": 22.0, "Gramaje (g)": 42, "SOM (%)": 4.1},
